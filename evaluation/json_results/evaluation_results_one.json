@@ -1,0 +1,8 @@
+{
+  "name": "Basic RAG",
+  "average_precision": 0.395,
+  "average_recall": 0.25666666666666665,
+  "average_f1": 0.311150895140665,
+  "average_mrr": 0.405,
+  "end_to_end_accuracy": 0.67
+}
