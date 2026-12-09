@@ -1,0 +1,8 @@
+{
+  "name": "Summary Indexing + Re-Ranking",
+  "average_precision": 0.395,
+  "average_recall": 0.24999999999999997,
+  "average_f1": 0.3062015503875969,
+  "average_mrr": 0.43,
+  "end_to_end_accuracy": 0.75
+}
